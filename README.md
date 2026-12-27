@@ -56,7 +56,7 @@ Creates a single AWS IAM role with a trust (assume role) policy. The fundamental
 
 ```hcl
 module "lambda_role" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-iam-role-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-iam-role-aws.git?ref=v1.1.0"
 
   namespace   = "acme"
   environment = "prod"
